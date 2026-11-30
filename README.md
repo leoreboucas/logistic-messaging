@@ -1,6 +1,6 @@
 # logistic-messaging
 
-Microsserviço de mensageria em tempo real desenvolvido como extensão do projeto [logistic](https://github.com/leoreboucas/logistic-project). Permite que clientes, entregadores e empresas se comuniquem com suporte de um bot de triagem baseado em IA antes de serem encaminhados para atendimento humano.
+Microsserviço de mensageria em tempo real desenvolvido como extensão do projeto [logistic](https://github.com/leoreboucas/logistic-api). Permite que clientes, entregadores e empresas se comuniquem com suporte de um bot de triagem baseado em IA antes de serem encaminhados para atendimento humano.
 
 ---
 
